@@ -2,7 +2,7 @@
 
 Navigate quickly:
 - [Generating the blacklist](#generating-the-blacklist)
-- [Downloading the blacklist](#downloading-the-blacklist)
+- [Downloading the blacklist](#downloads)
 - [Implementing the blacklist](#implementing-the-blacklist)
 - [Integrate your whitelist](#integrate-your-whitelist)
 
