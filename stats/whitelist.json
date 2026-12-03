@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T00:32:05.131362+00:00",
+  "generated_at": "2026-12-03T00:34:18.164738+00:00",
   "state": "measured",
   "entries": 2065,
   "unique": 2065,
@@ -312,6 +312,12 @@
       ]
     },
     {
+      "domain": "assets.alicdn.com",
+      "held_back_from": [
+        "EasyPrivacy"
+      ]
+    },
+    {
       "domain": "assets.minutemediacdn.com",
       "held_back_from": [
         "EasyPrivacy"
@@ -349,12 +355,6 @@
         "blocklist-domains",
         "hostsVN domains",
         "Ads and tracking extended"
-      ]
-    },
-    {
-      "domain": "baihe.com",
-      "held_back_from": [
-        "blocklist-domains"
       ]
     },
     {

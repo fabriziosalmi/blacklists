@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-02T00:31:56.625645+00:00",
-  "published_domains": 4772349,
+  "generated_at": "2026-12-03T00:34:11.740771+00:00",
+  "published_domains": 4732591,
   "reference": {
     "name": "Universite Toulouse 1 Capitole blacklists",
     "url": "https://dsi.ut-capitole.fr/blacklists/index_en.php",
@@ -10,8 +10,8 @@
   "categories": [
     {
       "category": "adult",
-      "domains": 622013,
-      "percent": 13.03,
+      "domains": 621387,
+      "percent": 13.13,
       "reference_size": 4599292
     }
   ]
