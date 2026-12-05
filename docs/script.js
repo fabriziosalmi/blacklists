@@ -814,6 +814,7 @@
             btn.innerHTML = 'Copied';
             setTimeout(() => {
                 btn.classList.remove('copied');
+                // slopless-disable-next-line VBC-070 -- puts back the button's own markup, saved in showCopied before it changed
                 btn.innerHTML = original;
             }, 2000);
         }
