@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-04T00:37:22.026976+00:00",
+  "generated_at": "2026-12-05T00:25:24.434260+00:00",
   "state": "measured",
   "entries": 2065,
   "unique": 2065,
-  "active": 642,
-  "dormant": 1423,
+  "active": 643,
+  "dormant": 1422,
   "duplicates": [],
   "active_entries": [
     {
@@ -2194,7 +2194,6 @@
       "held_back_from": [
         "blocklist-domains",
         "Ultimate",
-        "Threat Intelligence Feeds",
         "Ultimate Hosts Blacklist (domains2)"
       ]
     },
@@ -2303,7 +2302,8 @@
       "domain": "limetorrents.lol",
       "held_back_from": [
         "blocklist-domains",
-        "Anti-Piracy"
+        "Anti-Piracy",
+        "Threat Intelligence Feeds"
       ]
     },
     {
@@ -3658,6 +3658,12 @@
       "domain": "techrepublic.com",
       "held_back_from": [
         "EasyList"
+      ]
+    },
+    {
+      "domain": "telegram.org",
+      "held_back_from": [
+        "EasyPrivacy"
       ]
     },
     {
