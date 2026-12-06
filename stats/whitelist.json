@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T00:25:24.434260+00:00",
+  "generated_at": "2026-12-06T00:26:59.894878+00:00",
   "state": "measured",
   "entries": 2065,
   "unique": 2065,
@@ -3070,7 +3070,6 @@
     {
       "domain": "report-uri.com",
       "held_back_from": [
-        "ShadowWhisperer Tracking",
         "EasyPrivacy"
       ]
     },
