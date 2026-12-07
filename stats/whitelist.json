@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T00:26:59.894878+00:00",
+  "generated_at": "2026-12-07T00:27:16.575356+00:00",
   "state": "measured",
   "entries": 2065,
   "unique": 2065,
@@ -1906,7 +1906,6 @@
     {
       "domain": "ichnaea.netflix.com",
       "held_back_from": [
-        "Multi-party trackers",
         "ShadowWhisperer Tracking",
         "Ultimate",
         "Tracking aggressive extended",
