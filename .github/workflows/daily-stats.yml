@@ -25,10 +25,14 @@ jobs:
           fetch-depth: 0  # Full history for trend analysis
           ref: main
 
+      # 3.12, as the release and the tests. Dependabot rewrites
+      # requirements-stats.txt without its python_full_version markers and
+      # keeps only the >=3.12 pins (contourpy 1.4.0, numpy 2.5.x), which do
+      # not install on 3.11.
       - name: Set up Python
         uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
-          python-version: '3.11'
+          python-version: '3.12'
 
       - name: Install Python Dependencies
         run: |
