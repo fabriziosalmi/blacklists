@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-08T00:25:07.003717+00:00",
+  "generated_at": "2026-12-09T00:24:59.126701+00:00",
   "state": "measured",
   "entries": 2065,
   "unique": 2065,
-  "active": 643,
-  "dormant": 1422,
+  "active": 645,
+  "dormant": 1420,
   "duplicates": [],
   "active_entries": [
     {
@@ -13,6 +13,12 @@
         "Anti-Piracy",
         "EasyList",
         "EasyPrivacy"
+      ]
+    },
+    {
+      "domain": "56.com",
+      "held_back_from": [
+        "blocklist-domains"
       ]
     },
     {
@@ -2689,6 +2695,12 @@
       "domain": "nitroflare.com",
       "held_back_from": [
         "EasyList"
+      ]
+    },
+    {
+      "domain": "nj.com",
+      "held_back_from": [
+        "EasyPrivacy"
       ]
     },
     {
