@@ -35,16 +35,16 @@ https://github.com/fabriziosalmi/blacklists/releases/download/latest/blacklist.t
 <!-- STATS_START -->
 ## Daily Statistics
 
-**Last Updated**: 2026-12-09 01:11 UTC
+**Last Updated**: 2026-12-10 01:17 UTC
 
 | Metric | Value |
 |--------|-------|
-| **Total Domains** | **4,707,303** |
+| **Total Domains** | **4,716,350** |
 | **Whitelisted** | 2,065 |
 | **Sources** | 39 |
-| **Daily Change** | +38,448 (+0.82%) |
-| **Weekly Change** | -932,781 (-16.54%) |
-| **Monthly Change** | -570,886 (-10.82%) |
+| **Daily Change** | +9,047 (+0.19%) |
+| **Weekly Change** | -923,734 (-16.38%) |
+| **Monthly Change** | -155,796 (-3.20%) |
 
 ![Trend Chart](stats/trend.png)
 
