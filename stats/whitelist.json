@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-09T00:24:59.126701+00:00",
+  "generated_at": "2026-12-10T00:27:37.802150+00:00",
   "state": "measured",
   "entries": 2065,
   "unique": 2065,
-  "active": 645,
-  "dormant": 1420,
+  "active": 644,
+  "dormant": 1421,
   "duplicates": [],
   "active_entries": [
     {
@@ -1267,6 +1267,7 @@
     {
       "domain": "eventbrite.com",
       "held_back_from": [
+        "EasyList",
         "EasyPrivacy"
       ]
     },
@@ -2695,12 +2696,6 @@
       "domain": "nitroflare.com",
       "held_back_from": [
         "EasyList"
-      ]
-    },
-    {
-      "domain": "nj.com",
-      "held_back_from": [
-        "EasyPrivacy"
       ]
     },
     {
