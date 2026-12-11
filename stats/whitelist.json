@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-10T00:27:37.802150+00:00",
+  "generated_at": "2026-12-11T00:28:55.353910+00:00",
   "state": "measured",
   "entries": 2065,
   "unique": 2065,
-  "active": 644,
-  "dormant": 1421,
+  "active": 643,
+  "dormant": 1422,
   "duplicates": [],
   "active_entries": [
     {
@@ -306,6 +306,7 @@
     {
       "domain": "assets.adobedtm.com",
       "held_back_from": [
+        "Ultimate",
         "Ads and tracking extended",
         "Tracking aggressive extended",
         "EasyPrivacy"
@@ -625,7 +626,6 @@
     {
       "domain": "cdn.statically.io",
       "held_back_from": [
-        "EasyList",
         "EasyPrivacy"
       ]
     },
@@ -3036,12 +3036,6 @@
       ]
     },
     {
-      "domain": "rapidvideo.com",
-      "held_back_from": [
-        "Threat Intelligence Feeds"
-      ]
-    },
-    {
       "domain": "rarbgmirrored.org",
       "held_back_from": [
         "Anti-Piracy"
@@ -3112,6 +3106,7 @@
     {
       "domain": "s.pinimg.com",
       "held_back_from": [
+        "Ultimate",
         "Tracking aggressive extended",
         "EasyPrivacy"
       ]
