@@ -10,8 +10,6 @@ authors:
 repository-code: "https://github.com/fabriziosalmi/blacklists"
 url: "https://github.com/fabriziosalmi/blacklists"
 license: "GPL-3.0"
-version: "latest"
-date-released: "2026-09-09"
 keywords:
   - "banned-sites"
   - "blacklist"
