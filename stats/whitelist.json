@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-12T00:27:51.321491+00:00",
+  "generated_at": "2026-12-13T00:31:14.836846+00:00",
   "state": "measured",
   "entries": 2065,
   "unique": 2065,
-  "active": 643,
-  "dormant": 1422,
+  "active": 641,
+  "dormant": 1424,
   "duplicates": [],
   "active_entries": [
     {
@@ -154,12 +154,6 @@
       "domain": "agoda.com",
       "held_back_from": [
         "EasyList"
-      ]
-    },
-    {
-      "domain": "ajax.cloudflare.com",
-      "held_back_from": [
-        "Ad-Block HOSTS"
       ]
     },
     {
@@ -652,7 +646,6 @@
     {
       "domain": "cdp.cloud.unity3d.com",
       "held_back_from": [
-        "Ad-Block HOSTS",
         "NoTrack blocklist",
         "ShadowWhisperer Tracking",
         "1Hosts (Lite)",
@@ -1704,7 +1697,6 @@
     {
       "domain": "gowc.us",
       "held_back_from": [
-        "Threat Intelligence Feeds",
         "Ultimate Hosts Blacklist (domains2)"
       ]
     },
@@ -1850,12 +1842,6 @@
       "domain": "i.shoosh.co",
       "held_back_from": [
         "blocklist-domains"
-      ]
-    },
-    {
-      "domain": "i1.wp.com",
-      "held_back_from": [
-        "Ad-Block HOSTS"
       ]
     },
     {
@@ -2021,7 +2007,6 @@
     {
       "domain": "in.appcenter.ms",
       "held_back_from": [
-        "Ad-Block HOSTS",
         "ShadowWhisperer Tracking",
         "1Hosts (Lite)",
         "Ultimate",
@@ -3269,7 +3254,6 @@
     {
       "domain": "self.events.data.microsoft.com",
       "held_back_from": [
-        "Ad-Block HOSTS",
         "Ads and tracking extended"
       ]
     },
