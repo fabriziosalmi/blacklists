@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-15T01:16:44.349634",
-  "total_domains": 4737558,
+  "generated_at": "2026-12-16T01:11:19.951493",
+  "total_domains": 4763957,
   "whitelisted_domains": 2065,
   "blacklist_sources": 39,
   "changes": {
     "daily": {
-      "count": -4847,
-      "percentage": -0.1
+      "count": 26399,
+      "percentage": 0.56
     },
     "weekly": {
-      "count": 68703,
-      "percentage": 1.47
+      "count": 56654,
+      "percentage": 1.2
     },
     "monthly": {
-      "count": -590770,
-      "percentage": -11.09
+      "count": -576730,
+      "percentage": -10.8
     }
   }
 }
