@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T00:25:50.512510+00:00",
+  "generated_at": "2026-12-17T00:21:37.205933+00:00",
   "state": "measured",
   "entries": 2065,
   "unique": 2065,
@@ -1636,6 +1636,7 @@
       "domain": "github.com",
       "held_back_from": [
         "uBO badware risks",
+        "EasyList",
         "EasyPrivacy"
       ]
     },
