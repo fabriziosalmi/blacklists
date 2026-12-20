@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T00:21:17.828869+00:00",
+  "generated_at": "2026-12-20T00:23:47.981414+00:00",
   "state": "measured",
   "entries": 2065,
   "unique": 2065,
@@ -1066,8 +1066,7 @@
       "domain": "disneyholidays.fr",
       "held_back_from": [
         "blocklist-domains",
-        "Ultimate",
-        "Threat Intelligence Feeds"
+        "Ultimate"
       ]
     },
     {
