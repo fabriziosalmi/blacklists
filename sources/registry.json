@@ -105,11 +105,11 @@
       "detail": "As of 2026-10-22 the project page and the whole /blacklists/download/ path return HTTP 404, and so does the FTP mirror under ftp.ut-capitole.fr. The only copy left is a third-party mirror on GitHub, not fetched for the same reason firebog is not. The three lists supplied about 148,000 domains no other source did."
     },
     {
-      "name": "What-Zit-Tooya/Ad-Block Ad-Block HOSTS",
+      "name": "Ad-Block HOSTS (What-Zit-Tooya/Ad-Block)",
       "homepage": "https://github.com/What-Zit-Tooya/Ad-Block",
       "reason": "unavailable",
       "license": "MIT",
-      "detail": "Repository deleted; both the repository page and the raw list URL return HTTP 404."
+      "detail": "As of 2026-12-07 the repository and the raw list URL return HTTP 404, and the account lists no public repositories. The last-known-good copy was used until 2026-12-12; from 2026-12-13 the published list carried none of its 1,582 domains, about 780 of which no other source supplied."
     }
   ],
   "sources": [

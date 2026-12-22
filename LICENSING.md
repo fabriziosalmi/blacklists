@@ -61,11 +61,11 @@ cannot offer it either.
 | `CC0-1.0` | 2 | Public domain dedication; imposes no downstream condition. |
 | `GPL-3.0-only` | 12 | The licence elected for the aggregate. |
 | `GPL-3.0-or-later` | 2 | May be used under GPL-3.0, which is what the aggregate elects. Dual-licensed upstream; this project elects the GPL-3.0-or-later branch. |
-| `MIT` | 16 | Permissive and GPL-compatible; imposes only notice retention. |
+| `MIT` | 15 | Permissive and GPL-compatible; imposes only notice retention. |
 | `MPL-2.0` | 1 | MPL-2.0 section 3.3 expressly permits distribution under a Secondary License, which includes GPL-3.0. |
 | `Unlicense` | 4 | Public domain dedication; imposes no downstream condition. |
 
-**40 of 40 sources** are settled on this basis.
+**39 of 39 sources** are settled on this basis.
 
 ### Dual-licensed sources: the branch elected
 

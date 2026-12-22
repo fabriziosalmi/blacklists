@@ -1,7 +1,7 @@
 NOTICES
 =======
 
-The blacklist distributed with this file is an aggregate of 40 domain
+The blacklist distributed with this file is an aggregate of 39 domain
 lists produced by other people. It is published under GPL-3.0-only; see
 LICENSING.md in the project repository for why.
 
@@ -12,7 +12,7 @@ a release asset never sees the repository.
 
 The authoritative licence text for each entry is at the URL given.
 
-Verbatim copyright notices are reproduced for 18 of the 40 entries,
+Verbatim copyright notices are reproduced for 17 of the 39 entries,
 which covers every source whose licence requires it - MIT, Apache-2.0, BSD and
 ISC all ask for the notice to accompany the work. The remaining entries are
 copyleft, share-alike or public-domain sources that state no copyright line to
