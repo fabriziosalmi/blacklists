@@ -1,7 +1,7 @@
 NOTICES
 =======
 
-The blacklist distributed with this file is an aggregate of 40 domain
+The blacklist distributed with this file is an aggregate of 39 domain
 lists produced by other people. It is published under GPL-3.0-only; see
 LICENSING.md in the project repository for why.
 
@@ -12,7 +12,7 @@ a release asset never sees the repository.
 
 The authoritative licence text for each entry is at the URL given.
 
-Verbatim copyright notices are reproduced for 18 of the 40 entries,
+Verbatim copyright notices are reproduced for 17 of the 39 entries,
 which covers every source whose licence requires it - MIT, Apache-2.0, BSD and
 ISC all ask for the notice to accompany the work. The remaining entries are
 copyleft, share-alike or public-domain sources that state no copyright line to
@@ -33,13 +33,6 @@ Full licence map  : https://github.com/fabriziosalmi/blacklists/blob/main/SOURCE
     Homepage    : https://github.com/badmojr/1Hosts
     Licence     : MPL-2.0
     Licence text: https://github.com/badmojr/1Hosts/blob/master/LICENSE
-Ad-Block HOSTS
-    Project     : What-Zit-Tooya/Ad-Block
-    Attribution : What-Zit-Tooya
-    Homepage    : https://github.com/What-Zit-Tooya/Ad-Block
-    Licence     : MIT
-    Licence text: https://github.com/What-Zit-Tooya/Ad-Block/blob/main/LICENSE
-    Copyright   : Copyright (c) 2021 What Zit Tooya
 AdGuard DNS filter
     Project     : AdGuard DNS filter
     Attribution : AdGuard

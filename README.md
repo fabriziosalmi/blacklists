@@ -91,7 +91,6 @@ Upstream sources currently aggregated:
 [The-Big-List-of-Hacked-Malware-Web-Sites](https://github.com/mitchellkrogza/The-Big-List-of-Hacked-Malware-Web-Sites) ·
 [ThioJoe/YT-Spam-Lists](https://github.com/ThioJoe/YT-Spam-Lists) ·
 [Ultimate.Hosts.Blacklist](https://github.com/Ultimate-Hosts-Blacklist/Ultimate.Hosts.Blacklist) ·
-[What-Zit-Tooya/Ad-Block](https://github.com/What-Zit-Tooya/Ad-Block) ·
 [badmojr/1Hosts](https://github.com/badmojr/1Hosts) ·
 [bigdargon/hostsVN](https://github.com/bigdargon/hostsVN) ·
 [dmachard/blocklist-domains](https://github.com/dmachard/blocklist-domains) ·

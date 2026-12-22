@@ -57,7 +57,6 @@ Attribution key:
 |---|---|---|---|---|
 | GetAdmiral domains | LanikSJ - https://github.com/LanikSJ/ubo-filters | MIT | Keep notice | [github-api](https://github.com/LanikSJ/ubo-filters/blob/main/LICENSE) |
 | blocklist-domains | Denis Machard - https://github.com/dmachard/blocklist-domains | MIT | Keep notice | [github-api](https://github.com/dmachard/blocklist-domains/blob/main/LICENSE) |
-| Ad-Block HOSTS | What-Zit-Tooya - https://github.com/What-Zit-Tooya/Ad-Block | MIT | Keep notice | [github-api](https://github.com/What-Zit-Tooya/Ad-Block/blob/main/LICENSE) |
 | First-party only trackers | Geoffrey 'Frogeye' Preud'homme - https://hostfiles.frogeye.fr/ | MIT | Keep notice | [list-header](https://git.frogeye.fr/geoffrey/eulaurarien/src/branch/master/LICENSE) |
 | First-party trackers | Geoffrey 'Frogeye' Preud'homme - https://hostfiles.frogeye.fr/ | MIT | Keep notice | [list-header](https://git.frogeye.fr/geoffrey/eulaurarien/src/branch/master/LICENSE) |
 | Multi-party only trackers | Geoffrey 'Frogeye' Preud'homme - https://hostfiles.frogeye.fr/ | MIT | Keep notice | [list-header](https://git.frogeye.fr/geoffrey/eulaurarien/src/branch/master/LICENSE) |
@@ -151,6 +150,7 @@ The following feeds are deliberately **not** fetched:
 | [Anti-Malware List (AdGuard Home) (DandelionSprout/adfilt)](https://github.com/DandelionSprout/adfilt) | duplicate | Dandelicence (custom) | The same list as the hosts variant in a different syntax: it contributed exactly ONE domain no other source did. Fetched twice for one domain, and carrying the same unsettled licence question. Removed on redundancy alone. |
 | [blackbook (stamparm/blackbook)](https://github.com/stamparm/blackbook) | licence | Public domain (asserted in README only) | Public domain is asserted in the project README rather than by a LICENSE file or a formal dedication, which is thin evidence on which to rest redistribution inside a copyleft aggregate. Supplied 325 domains no other source did - 0.005% of the list. Re-add if the author publishes CC0-1.0. |
 | [UT1 blacklists: publicite, cryptojacking, malware (Universite Toulouse 1 Capitole)](https://dsi.ut-capitole.fr/blacklists/index_en.php) | unavailable | CC-BY-SA-4.0 | As of 2026-10-22 the project page and the whole /blacklists/download/ path return HTTP 404, and so does the FTP mirror under ftp.ut-capitole.fr. The only copy left is a third-party mirror on GitHub, not fetched for the same reason firebog is not. The three lists supplied about 148,000 domains no other source did. |
+| [Ad-Block HOSTS (What-Zit-Tooya/Ad-Block)](https://github.com/What-Zit-Tooya/Ad-Block) | unavailable | MIT | As of 2026-12-07 the repository and the raw list URL return HTTP 404, and the account lists no public repositories. The last-known-good copy was used until 2026-12-12; from 2026-12-13 the published list carried none of its 1,582 domains, about 780 of which no other source supplied. |
 
 ---
 

@@ -2,8 +2,8 @@
   "schema_version": 1,
   "description": "Curated metadata for every upstream list aggregated by this project. Licences are recorded only when confirmed against an authoritative source (repository licence file, project licence page or the list's own header); otherwise license.verified is false and license.spdx is null. Categories reflect how each list is labelled upstream.",
   "licenses_verified_at": "2026-07-31",
-  "source_count": 40,
-  "upstream_count": 39,
+  "source_count": 39,
+  "upstream_count": 38,
   "first_party_count": 1,
   "removed_sources": [
     {
@@ -103,6 +103,13 @@
       "reason": "unavailable",
       "license": "CC-BY-SA-4.0",
       "detail": "As of 2026-10-22 the project page and the whole /blacklists/download/ path return HTTP 404, and so does the FTP mirror under ftp.ut-capitole.fr. The only copy left is a third-party mirror on GitHub, not fetched for the same reason firebog is not. The three lists supplied about 148,000 domains no other source did."
+    },
+    {
+      "name": "Ad-Block HOSTS (What-Zit-Tooya/Ad-Block)",
+      "homepage": "https://github.com/What-Zit-Tooya/Ad-Block",
+      "reason": "unavailable",
+      "license": "MIT",
+      "detail": "As of 2026-12-07 the repository and the raw list URL return HTTP 404, and the account lists no public repositories. The last-known-good copy was used until 2026-12-12; from 2026-12-13 the published list carried none of its 1,582 domains, about 780 of which no other source supplied."
     }
   ],
   "sources": [
@@ -213,34 +220,6 @@
       },
       "mirror_of": null,
       "notes": null
-    },
-    {
-      "id": "whatzittooya-adblock",
-      "url": "https://raw.githubusercontent.com/What-Zit-Tooya/Ad-Block/main/Main-Blocklist/Ad-Block-HOSTS.txt",
-      "first_party": false,
-      "name": "Ad-Block HOSTS",
-      "project": "What-Zit-Tooya/Ad-Block",
-      "maintainer": "What-Zit-Tooya",
-      "homepage": "https://github.com/What-Zit-Tooya/Ad-Block",
-      "categories": [
-        "ads"
-      ],
-      "license": {
-        "spdx": "MIT",
-        "name": "MIT License",
-        "url": "https://github.com/What-Zit-Tooya/Ad-Block/blob/main/LICENSE",
-        "verified": true,
-        "evidence": "github-api",
-        "copyright": "Copyright (c) 2021 What Zit Tooya",
-        "copyright_evidence": "license-file",
-        "checked_at": "2026-07-31",
-        "gpl3_compatibility": {
-          "status": "compatible",
-          "rationale": "Permissive and GPL-compatible; imposes only notice retention."
-        }
-      },
-      "mirror_of": null,
-      "notes": "Previously pointed at the GitHub HTML blob page, which served markup instead of a host list; corrected to the raw URL."
     },
     {
       "id": "notrack",
