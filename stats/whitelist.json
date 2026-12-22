@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T00:28:15.256407+00:00",
+  "generated_at": "2026-12-22T00:23:15.435005+00:00",
   "state": "measured",
   "entries": 2065,
   "unique": 2065,
@@ -3080,6 +3080,7 @@
     {
       "domain": "rt.com",
       "held_back_from": [
+        "Ultimate",
         "EasyList"
       ]
     },
