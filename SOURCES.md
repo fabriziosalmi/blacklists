@@ -57,7 +57,6 @@ Attribution key:
 |---|---|---|---|---|
 | GetAdmiral domains | LanikSJ - https://github.com/LanikSJ/ubo-filters | MIT | Keep notice | [github-api](https://github.com/LanikSJ/ubo-filters/blob/main/LICENSE) |
 | blocklist-domains | Denis Machard - https://github.com/dmachard/blocklist-domains | MIT | Keep notice | [github-api](https://github.com/dmachard/blocklist-domains/blob/main/LICENSE) |
-| Ad-Block HOSTS | What-Zit-Tooya - https://github.com/What-Zit-Tooya/Ad-Block | MIT | Keep notice | [github-api](https://github.com/What-Zit-Tooya/Ad-Block/blob/main/LICENSE) |
 | First-party only trackers | Geoffrey 'Frogeye' Preud'homme - https://hostfiles.frogeye.fr/ | MIT | Keep notice | [list-header](https://git.frogeye.fr/geoffrey/eulaurarien/src/branch/master/LICENSE) |
 | First-party trackers | Geoffrey 'Frogeye' Preud'homme - https://hostfiles.frogeye.fr/ | MIT | Keep notice | [list-header](https://git.frogeye.fr/geoffrey/eulaurarien/src/branch/master/LICENSE) |
 | Multi-party only trackers | Geoffrey 'Frogeye' Preud'homme - https://hostfiles.frogeye.fr/ | MIT | Keep notice | [list-header](https://git.frogeye.fr/geoffrey/eulaurarien/src/branch/master/LICENSE) |

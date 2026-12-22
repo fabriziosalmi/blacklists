@@ -33,13 +33,6 @@ Full licence map  : https://github.com/fabriziosalmi/blacklists/blob/main/SOURCE
     Homepage    : https://github.com/badmojr/1Hosts
     Licence     : MPL-2.0
     Licence text: https://github.com/badmojr/1Hosts/blob/master/LICENSE
-Ad-Block HOSTS
-    Project     : What-Zit-Tooya/Ad-Block
-    Attribution : What-Zit-Tooya
-    Homepage    : https://github.com/What-Zit-Tooya/Ad-Block
-    Licence     : MIT
-    Licence text: https://github.com/What-Zit-Tooya/Ad-Block/blob/main/LICENSE
-    Copyright   : Copyright (c) 2021 What Zit Tooya
 AdGuard DNS filter
     Project     : AdGuard DNS filter
     Attribution : AdGuard
