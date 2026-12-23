@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-22T00:23:15.435005+00:00",
+  "generated_at": "2026-12-23T00:22:14.535095+00:00",
   "state": "measured",
-  "entries": 2065,
-  "unique": 2065,
-  "active": 641,
+  "entries": 2066,
+  "unique": 2066,
+  "active": 642,
   "dormant": 1424,
   "duplicates": [],
   "active_entries": [
@@ -1344,6 +1344,12 @@
       "domain": "filmweb.pl",
       "held_back_from": [
         "blocklist-domains"
+      ]
+    },
+    {
+      "domain": "findfiles.net",
+      "held_back_from": [
+        "1Hosts (Lite)"
       ]
     },
     {
