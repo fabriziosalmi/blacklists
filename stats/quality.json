@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-23T00:22:00.042796+00:00",
+  "generated_at": "2026-12-24T00:22:36.082216+00:00",
   "ranking_source": "Tranco top 1M (tranco-list.eu), fetched at build time",
   "ranking_available": true,
-  "published_domains": 4875076,
+  "published_domains": 4887082,
   "size": {
-    "published_domains": 4875076,
-    "previous_domains": 4837836,
+    "published_domains": 4887082,
+    "previous_domains": 4875076,
     "baseline_source": "the previously published release",
     "accepted": true,
     "accepted_by_hand": false,
-    "detail": "+37,240 against the previous 4,837,836 (+0.8%), below the 50,000 domain floor for treating a percentage as meaningful"
+    "detail": "+12,006 against the previous 4,875,076 (+0.2%), below the 50,000 domain floor for treating a percentage as meaningful"
   },
   "protected": {
     "checked": 62,
@@ -19,9 +19,9 @@
   "popularity": {
     "blocked_in_band": {
       "top_1000": 148,
-      "top_10000": 1962,
-      "top_100000": 12040,
-      "top_1000000": 54772
+      "top_10000": 1965,
+      "top_100000": 12057,
+      "top_1000000": 54974
     },
     "review_rank": 1000,
     "enforced": true,
@@ -73,7 +73,7 @@
       },
       {
         "domain": "doubleclick.net",
-        "rank": 54,
+        "rank": 53,
         "sources": [
           "blocklist-domains",
           "NoTrack blocklist",
@@ -98,7 +98,7 @@
       },
       {
         "domain": "mybluehost.me",
-        "rank": 108,
+        "rank": 104,
         "sources": [
           "blocklist-domains",
           "uBO badware risks",
@@ -129,8 +129,17 @@
         ]
       },
       {
-        "domain": "gvt2.com",
+        "domain": "pushy.io",
         "rank": 117,
+        "sources": [
+          "ShadowWhisperer Ads",
+          "1Hosts (Lite)",
+          "Ultimate"
+        ]
+      },
+      {
+        "domain": "gvt2.com",
+        "rank": 118,
         "sources": [
           "blocklist-domains",
           "ShadowWhisperer Tracking",
@@ -142,17 +151,8 @@
         ]
       },
       {
-        "domain": "pushy.io",
-        "rank": 122,
-        "sources": [
-          "ShadowWhisperer Ads",
-          "1Hosts (Lite)",
-          "Ultimate"
-        ]
-      },
-      {
         "domain": "duckdns.org",
-        "rank": 140,
+        "rank": 142,
         "sources": [
           "uBO badware risks",
           "Tracking aggressive extended",
@@ -161,7 +161,7 @@
       },
       {
         "domain": "crashlytics.com",
-        "rank": 168,
+        "rank": 165,
         "sources": [
           "blocklist-domains",
           "NoTrack blocklist",
@@ -189,7 +189,7 @@
       },
       {
         "domain": "ipify.org",
-        "rank": 177,
+        "rank": 176,
         "sources": [
           "ShadowWhisperer Tracking",
           "Ultimate"
@@ -197,7 +197,7 @@
       },
       {
         "domain": "amazon-adsystem.com",
-        "rank": 186,
+        "rank": 188,
         "sources": [
           "blocklist-domains",
           "ShadowWhisperer Ads",
@@ -224,7 +224,7 @@
       },
       {
         "domain": "app-measurement.com",
-        "rank": 207,
+        "rank": 208,
         "sources": [
           "blocklist-domains",
           "NoTrack blocklist",
@@ -238,8 +238,21 @@
         ]
       },
       {
+        "domain": "app-analytics-services.com",
+        "rank": 211,
+        "sources": [
+          "blocklist-domains",
+          "ShadowWhisperer Tracking",
+          "1Hosts (Lite)",
+          "hostsVN adservers",
+          "hostsVN domains",
+          "Ultimate",
+          "AdGuard DNS filter"
+        ]
+      },
+      {
         "domain": "google-analytics.com",
-        "rank": 212,
+        "rank": 213,
         "sources": [
           "blocklist-domains",
           "NoTrack blocklist",
@@ -252,19 +265,6 @@
           "Ads and tracking extended",
           "AdGuard DNS filter",
           "EasyPrivacy"
-        ]
-      },
-      {
-        "domain": "app-analytics-services.com",
-        "rank": 214,
-        "sources": [
-          "blocklist-domains",
-          "ShadowWhisperer Tracking",
-          "1Hosts (Lite)",
-          "hostsVN adservers",
-          "hostsVN domains",
-          "Ultimate",
-          "AdGuard DNS filter"
         ]
       },
       {
@@ -285,7 +285,7 @@
       },
       {
         "domain": "scorecardresearch.com",
-        "rank": 222,
+        "rank": 221,
         "sources": [
           "blocklist-domains",
           "NoTrack blocklist",
@@ -299,8 +299,21 @@
         ]
       },
       {
+        "domain": "mtgglobals.com",
+        "rank": 240,
+        "sources": [
+          "blocklist-domains",
+          "ShadowWhisperer Ads",
+          "1Hosts (Lite)",
+          "hostsVN adservers",
+          "hostsVN domains",
+          "Ultimate",
+          "AdGuard DNS filter"
+        ]
+      },
+      {
         "domain": "criteo.com",
-        "rank": 241,
+        "rank": 242,
         "sources": [
           "blocklist-domains",
           "NoTrack blocklist",
@@ -317,21 +330,8 @@
         ]
       },
       {
-        "domain": "mtgglobals.com",
-        "rank": 243,
-        "sources": [
-          "blocklist-domains",
-          "ShadowWhisperer Ads",
-          "1Hosts (Lite)",
-          "hostsVN adservers",
-          "hostsVN domains",
-          "Ultimate",
-          "AdGuard DNS filter"
-        ]
-      },
-      {
         "domain": "applovin.com",
-        "rank": 244,
+        "rank": 243,
         "sources": [
           "blocklist-domains",
           "NoTrack blocklist",
@@ -348,7 +348,7 @@
       },
       {
         "domain": "adtrafficquality.google",
-        "rank": 251,
+        "rank": 252,
         "sources": [
           "blocklist-domains",
           "ShadowWhisperer Ads",
@@ -361,8 +361,21 @@
         ]
       },
       {
-        "domain": "demdex.net",
+        "domain": "online-metrix.net",
         "rank": 277,
+        "sources": [
+          "blocklist-domains",
+          "NoTrack blocklist",
+          "ShadowWhisperer Tracking",
+          "1Hosts (Lite)",
+          "Ultimate",
+          "Ads and tracking extended",
+          "EasyPrivacy"
+        ]
+      },
+      {
+        "domain": "demdex.net",
+        "rank": 279,
         "sources": [
           "blocklist-domains",
           "NoTrack blocklist",
@@ -376,31 +389,8 @@
         ]
       },
       {
-        "domain": "online-metrix.net",
-        "rank": 279,
-        "sources": [
-          "blocklist-domains",
-          "NoTrack blocklist",
-          "ShadowWhisperer Tracking",
-          "1Hosts (Lite)",
-          "Ultimate",
-          "Ads and tracking extended",
-          "EasyPrivacy"
-        ]
-      },
-      {
-        "domain": "datadoghq.com",
-        "rank": 282,
-        "sources": [
-          "NoTrack blocklist",
-          "ShadowWhisperer Tracking",
-          "Ads and tracking extended",
-          "EasyPrivacy"
-        ]
-      },
-      {
         "domain": "telecid.ru",
-        "rank": 284,
+        "rank": 283,
         "sources": [
           "blocklist-domains",
           "NoTrack blocklist",
@@ -408,6 +398,16 @@
           "Ultimate",
           "oisd small",
           "AdGuard DNS filter"
+        ]
+      },
+      {
+        "domain": "datadoghq.com",
+        "rank": 284,
+        "sources": [
+          "NoTrack blocklist",
+          "ShadowWhisperer Tracking",
+          "Ads and tracking extended",
+          "EasyPrivacy"
         ]
       },
       {
@@ -462,7 +462,7 @@
       },
       {
         "domain": "appsflyer.com",
-        "rank": 326,
+        "rank": 330,
         "sources": [
           "blocklist-domains",
           "NoTrack blocklist",
@@ -474,7 +474,7 @@
       },
       {
         "domain": "cloudflareinsights.com",
-        "rank": 339,
+        "rank": 338,
         "sources": [
           "blocklist-domains",
           "ShadowWhisperer Tracking",
@@ -488,7 +488,7 @@
       },
       {
         "domain": "dynatrace.com",
-        "rank": 349,
+        "rank": 348,
         "sources": [
           "ShadowWhisperer Tracking",
           "hostsVN adservers",
@@ -499,7 +499,7 @@
       },
       {
         "domain": "rubiconproject.com",
-        "rank": 354,
+        "rank": 355,
         "sources": [
           "blocklist-domains",
           "NoTrack blocklist",
@@ -514,7 +514,7 @@
       },
       {
         "domain": "clarity.ms",
-        "rank": 355,
+        "rank": 357,
         "sources": [
           "blocklist-domains",
           "NoTrack blocklist",
@@ -556,8 +556,21 @@
         ]
       },
       {
+        "domain": "dotomi.com",
+        "rank": 376,
+        "sources": [
+          "blocklist-domains",
+          "NoTrack blocklist",
+          "hostsVN adservers",
+          "hostsVN domains",
+          "Ads and tracking extended",
+          "AdGuard DNS filter",
+          "EasyList"
+        ]
+      },
+      {
         "domain": "smartadserver.com",
-        "rank": 375,
+        "rank": 383,
         "sources": [
           "blocklist-domains",
           "NoTrack blocklist",
@@ -573,21 +586,8 @@
         ]
       },
       {
-        "domain": "dotomi.com",
-        "rank": 377,
-        "sources": [
-          "blocklist-domains",
-          "NoTrack blocklist",
-          "hostsVN adservers",
-          "hostsVN domains",
-          "Ads and tracking extended",
-          "AdGuard DNS filter",
-          "EasyList"
-        ]
-      },
-      {
         "domain": "browser-intake-datadoghq.com",
-        "rank": 388,
+        "rank": 389,
         "sources": [
           "NoTrack blocklist",
           "ShadowWhisperer Tracking",
@@ -612,7 +612,7 @@
       },
       {
         "domain": "163.com",
-        "rank": 422,
+        "rank": 423,
         "sources": [
           "blocklist-domains",
           "EasyPrivacy"
@@ -636,7 +636,7 @@
       },
       {
         "domain": "pangle.io",
-        "rank": 448,
+        "rank": 449,
         "sources": [
           "blocklist-domains",
           "ShadowWhisperer Ads",
@@ -649,7 +649,7 @@
       },
       {
         "domain": "tiktokpangle.us",
-        "rank": 455,
+        "rank": 454,
         "sources": [
           "blocklist-domains",
           "ShadowWhisperer Ads",
@@ -663,7 +663,7 @@
       },
       {
         "domain": "adsafeprotected.com",
-        "rank": 458,
+        "rank": 457,
         "sources": [
           "blocklist-domains",
           "NoTrack blocklist",
@@ -679,7 +679,7 @@
       },
       {
         "domain": "statsigapi.net",
-        "rank": 462,
+        "rank": 460,
         "sources": [
           "blocklist-domains",
           "ShadowWhisperer Tracking",
@@ -702,7 +702,7 @@
       },
       {
         "domain": "featureassets.org",
-        "rank": 471,
+        "rank": 470,
         "sources": [
           "ShadowWhisperer Tracking",
           "hostsVN adservers",
@@ -711,7 +711,7 @@
       },
       {
         "domain": "prodregistryv2.org",
-        "rank": 474,
+        "rank": 472,
         "sources": [
           "ShadowWhisperer Tracking",
           "1Hosts (Lite)",
@@ -720,7 +720,7 @@
       },
       {
         "domain": "footprintdns.com",
-        "rank": 490,
+        "rank": 488,
         "sources": [
           "ShadowWhisperer Tracking",
           "1Hosts (Lite)",
@@ -751,7 +751,7 @@
       },
       {
         "domain": "klaviyo.com",
-        "rank": 508,
+        "rank": 509,
         "sources": [
           "NoTrack blocklist",
           "Ultimate Hosts Blacklist (domains2)",
@@ -761,7 +761,7 @@
       },
       {
         "domain": "inmobi.com",
-        "rank": 518,
+        "rank": 512,
         "sources": [
           "blocklist-domains",
           "NoTrack blocklist",
@@ -776,7 +776,7 @@
       },
       {
         "domain": "conviva.com",
-        "rank": 522,
+        "rank": 524,
         "sources": [
           "blocklist-domains",
           "NoTrack blocklist",
@@ -790,7 +790,7 @@
       },
       {
         "domain": "bodis.com",
-        "rank": 524,
+        "rank": 531,
         "sources": [
           "ShadowWhisperer Ads",
           "hostsVN adservers",
@@ -799,7 +799,7 @@
       },
       {
         "domain": "addtoany.com",
-        "rank": 529,
+        "rank": 533,
         "sources": [
           "NoTrack blocklist",
           "1Hosts (Lite)",
@@ -810,7 +810,7 @@
       },
       {
         "domain": "nease.net",
-        "rank": 531,
+        "rank": 536,
         "sources": [
           "blocklist-domains",
           "Ultimate"
@@ -818,40 +818,7 @@
       },
       {
         "domain": "openx.net",
-        "rank": 533,
-        "sources": [
-          "blocklist-domains",
-          "NoTrack blocklist",
-          "ShadowWhisperer Ads",
-          "1Hosts (Lite)",
-          "hostsVN adservers",
-          "hostsVN domains",
-          "Ultimate",
-          "oisd small",
-          "Ads and tracking extended",
-          "AdGuard DNS filter",
-          "EasyList"
-        ]
-      },
-      {
-        "domain": "nr-data.net",
-        "rank": 569,
-        "sources": [
-          "blocklist-domains",
-          "NoTrack blocklist",
-          "ShadowWhisperer Tracking",
-          "1Hosts (Lite)",
-          "hostsVN adservers",
-          "hostsVN domains",
-          "Ultimate",
-          "Ads and tracking extended",
-          "AdGuard DNS filter",
-          "EasyPrivacy"
-        ]
-      },
-      {
-        "domain": "3lift.com",
-        "rank": 570,
+        "rank": 537,
         "sources": [
           "blocklist-domains",
           "NoTrack blocklist",
@@ -868,7 +835,7 @@
       },
       {
         "domain": "adobedtm.com",
-        "rank": 572,
+        "rank": 567,
         "sources": [
           "NoTrack blocklist",
           "ShadowWhisperer Tracking",
@@ -877,8 +844,41 @@
         ]
       },
       {
+        "domain": "nr-data.net",
+        "rank": 568,
+        "sources": [
+          "blocklist-domains",
+          "NoTrack blocklist",
+          "ShadowWhisperer Tracking",
+          "1Hosts (Lite)",
+          "hostsVN adservers",
+          "hostsVN domains",
+          "Ultimate",
+          "Ads and tracking extended",
+          "AdGuard DNS filter",
+          "EasyPrivacy"
+        ]
+      },
+      {
+        "domain": "3lift.com",
+        "rank": 569,
+        "sources": [
+          "blocklist-domains",
+          "NoTrack blocklist",
+          "ShadowWhisperer Ads",
+          "1Hosts (Lite)",
+          "hostsVN adservers",
+          "hostsVN domains",
+          "Ultimate",
+          "oisd small",
+          "Ads and tracking extended",
+          "AdGuard DNS filter",
+          "EasyList"
+        ]
+      },
+      {
         "domain": "aboutads.info",
-        "rank": 581,
+        "rank": 579,
         "sources": [
           "ShadowWhisperer Ads",
           "Ultimate"
@@ -886,14 +886,14 @@
       },
       {
         "domain": "amzn.to",
-        "rank": 585,
+        "rank": 586,
         "sources": [
           "Tracking aggressive extended"
         ]
       },
       {
         "domain": "pubmatic.com",
-        "rank": 592,
+        "rank": 594,
         "sources": [
           "blocklist-domains",
           "NoTrack blocklist",
@@ -928,7 +928,7 @@
       },
       {
         "domain": "360yield.com",
-        "rank": 603,
+        "rank": 602,
         "sources": [
           "blocklist-domains",
           "NoTrack blocklist",
@@ -962,7 +962,7 @@
       },
       {
         "domain": "adsrvr.org",
-        "rank": 613,
+        "rank": 612,
         "sources": [
           "blocklist-domains",
           "NoTrack blocklist",
@@ -979,7 +979,7 @@
       },
       {
         "domain": "onetrust.com",
-        "rank": 623,
+        "rank": 627,
         "sources": [
           "NoTrack blocklist",
           "ShadowWhisperer Ads",
@@ -988,7 +988,7 @@
       },
       {
         "domain": "intercom.io",
-        "rank": 627,
+        "rank": 629,
         "sources": [
           "ShadowWhisperer Tracking",
           "Ultimate Hosts Blacklist (domains2)",
@@ -1013,24 +1013,8 @@
         ]
       },
       {
-        "domain": "hotjar.com",
-        "rank": 653,
-        "sources": [
-          "blocklist-domains",
-          "NoTrack blocklist",
-          "ShadowWhisperer Tracking",
-          "hostsVN adservers",
-          "hostsVN domains",
-          "Ultimate",
-          "Ultimate Hosts Blacklist (domains2)",
-          "Ads and tracking extended",
-          "AdGuard DNS filter",
-          "EasyPrivacy"
-        ]
-      },
-      {
         "domain": "smaato.net",
-        "rank": 654,
+        "rank": 652,
         "sources": [
           "blocklist-domains",
           "NoTrack blocklist",
@@ -1047,7 +1031,7 @@
       },
       {
         "domain": "optimizely.com",
-        "rank": 655,
+        "rank": 653,
         "sources": [
           "blocklist-domains",
           "NoTrack blocklist",
@@ -1057,7 +1041,7 @@
       },
       {
         "domain": "stackadapt.com",
-        "rank": 657,
+        "rank": 654,
         "sources": [
           "blocklist-domains",
           "NoTrack blocklist",
@@ -1073,13 +1057,16 @@
         ]
       },
       {
-        "domain": "attn.tv",
-        "rank": 660,
+        "domain": "hotjar.com",
+        "rank": 659,
         "sources": [
+          "blocklist-domains",
           "NoTrack blocklist",
           "ShadowWhisperer Tracking",
-          "1Hosts (Lite)",
-          "oisd small",
+          "hostsVN adservers",
+          "hostsVN domains",
+          "Ultimate",
+          "Ultimate Hosts Blacklist (domains2)",
           "Ads and tracking extended",
           "AdGuard DNS filter",
           "EasyPrivacy"
@@ -1087,7 +1074,7 @@
       },
       {
         "domain": "imrworldwide.com",
-        "rank": 667,
+        "rank": 664,
         "sources": [
           "blocklist-domains",
           "NoTrack blocklist",
@@ -1098,6 +1085,19 @@
           "Ultimate",
           "Ultimate Hosts Blacklist (domains2)",
           "Ads and tracking extended",
+          "EasyPrivacy"
+        ]
+      },
+      {
+        "domain": "attn.tv",
+        "rank": 666,
+        "sources": [
+          "NoTrack blocklist",
+          "ShadowWhisperer Tracking",
+          "1Hosts (Lite)",
+          "oisd small",
+          "Ads and tracking extended",
+          "AdGuard DNS filter",
           "EasyPrivacy"
         ]
       },
@@ -1120,7 +1120,7 @@
       },
       {
         "domain": "doubleverify.com",
-        "rank": 679,
+        "rank": 681,
         "sources": [
           "blocklist-domains",
           "NoTrack blocklist",
@@ -1145,7 +1145,7 @@
       },
       {
         "domain": "stripchat.com",
-        "rank": 709,
+        "rank": 710,
         "sources": [
           "blocklist-domains",
           "StevenBlack hosts (base)",
@@ -1156,7 +1156,7 @@
       },
       {
         "domain": "bidswitch.net",
-        "rank": 710,
+        "rank": 711,
         "sources": [
           "blocklist-domains",
           "NoTrack blocklist",
@@ -1174,7 +1174,7 @@
       },
       {
         "domain": "adriver.ru",
-        "rank": 727,
+        "rank": 726,
         "sources": [
           "blocklist-domains",
           "NoTrack blocklist",
@@ -1223,7 +1223,7 @@
       },
       {
         "domain": "bugsnag.com",
-        "rank": 735,
+        "rank": 737,
         "sources": [
           "NoTrack blocklist",
           "ShadowWhisperer Tracking",
@@ -1234,7 +1234,7 @@
       },
       {
         "domain": "dv.tech",
-        "rank": 737,
+        "rank": 738,
         "sources": [
           "ShadowWhisperer Ads",
           "1Hosts (Lite)",
@@ -1243,14 +1243,14 @@
       },
       {
         "domain": "agora.io",
-        "rank": 740,
+        "rank": 743,
         "sources": [
           "ShadowWhisperer Tracking"
         ]
       },
       {
         "domain": "quantserve.com",
-        "rank": 746,
+        "rank": 747,
         "sources": [
           "blocklist-domains",
           "NoTrack blocklist",
@@ -1266,16 +1266,8 @@
         ]
       },
       {
-        "domain": "360.cn",
-        "rank": 754,
-        "sources": [
-          "Tracking aggressive extended",
-          "EasyPrivacy"
-        ]
-      },
-      {
         "domain": "newrelic.com",
-        "rank": 756,
+        "rank": 754,
         "sources": [
           "NoTrack blocklist",
           "ShadowWhisperer Tracking",
@@ -1285,8 +1277,16 @@
         ]
       },
       {
-        "domain": "mediafire.com",
+        "domain": "360.cn",
         "rank": 757,
+        "sources": [
+          "Tracking aggressive extended",
+          "EasyPrivacy"
+        ]
+      },
+      {
+        "domain": "mediafire.com",
+        "rank": 760,
         "sources": [
           "uBO badware risks",
           "Anti-Piracy",
@@ -1295,7 +1295,7 @@
       },
       {
         "domain": "agkn.com",
-        "rank": 764,
+        "rank": 766,
         "sources": [
           "blocklist-domains",
           "NoTrack blocklist",
@@ -1327,25 +1327,8 @@
         ]
       },
       {
-        "domain": "bidr.io",
-        "rank": 771,
-        "sources": [
-          "blocklist-domains",
-          "NoTrack blocklist",
-          "ShadowWhisperer Tracking",
-          "1Hosts (Lite)",
-          "hostsVN adservers",
-          "hostsVN domains",
-          "Ultimate",
-          "oisd small",
-          "Ads and tracking extended",
-          "AdGuard DNS filter",
-          "EasyPrivacy"
-        ]
-      },
-      {
         "domain": "creativecdn.com",
-        "rank": 772,
+        "rank": 774,
         "sources": [
           "blocklist-domains",
           "NoTrack blocklist",
@@ -1361,15 +1344,32 @@
         ]
       },
       {
+        "domain": "bidr.io",
+        "rank": 782,
+        "sources": [
+          "blocklist-domains",
+          "NoTrack blocklist",
+          "ShadowWhisperer Tracking",
+          "1Hosts (Lite)",
+          "hostsVN adservers",
+          "hostsVN domains",
+          "Ultimate",
+          "oisd small",
+          "Ads and tracking extended",
+          "AdGuard DNS filter",
+          "EasyPrivacy"
+        ]
+      },
+      {
         "domain": "erome.com",
-        "rank": 787,
+        "rank": 789,
         "sources": [
           "blocklist-domains"
         ]
       },
       {
         "domain": "1rx.io",
-        "rank": 794,
+        "rank": 793,
         "sources": [
           "blocklist-domains",
           "NoTrack blocklist",
@@ -1393,7 +1393,7 @@
       },
       {
         "domain": "moloco.com",
-        "rank": 807,
+        "rank": 810,
         "sources": [
           "blocklist-domains",
           "ShadowWhisperer Ads",
@@ -1404,15 +1404,8 @@
         ]
       },
       {
-        "domain": "safebrowsing.apple",
-        "rank": 811,
-        "sources": [
-          "ShadowWhisperer Tracking"
-        ]
-      },
-      {
         "domain": "criteo.net",
-        "rank": 814,
+        "rank": 813,
         "sources": [
           "blocklist-domains",
           "NoTrack blocklist",
@@ -1429,11 +1422,10 @@
         ]
       },
       {
-        "domain": "nel.goog",
-        "rank": 817,
+        "domain": "safebrowsing.apple",
+        "rank": 815,
         "sources": [
-          "ShadowWhisperer Tracking",
-          "Ultimate"
+          "ShadowWhisperer Tracking"
         ]
       },
       {
@@ -1456,14 +1448,14 @@
       },
       {
         "domain": "onlyfans.com",
-        "rank": 821,
+        "rank": 819,
         "sources": [
           "blocklist-domains"
         ]
       },
       {
         "domain": "crwdcntrl.net",
-        "rank": 823,
+        "rank": 821,
         "sources": [
           "blocklist-domains",
           "NoTrack blocklist",
@@ -1480,7 +1472,7 @@
       },
       {
         "domain": "px-cloud.net",
-        "rank": 828,
+        "rank": 827,
         "sources": [
           "ShadowWhisperer Tracking",
           "Ultimate",
@@ -1490,7 +1482,7 @@
       },
       {
         "domain": "contentsquare.net",
-        "rank": 830,
+        "rank": 829,
         "sources": [
           "blocklist-domains",
           "NoTrack blocklist",
@@ -1517,8 +1509,25 @@
         ]
       },
       {
-        "domain": "adjust.com",
+        "domain": "xvideos.com",
+        "rank": 837,
+        "sources": [
+          "blocklist-domains",
+          "EasyList",
+          "EasyPrivacy"
+        ]
+      },
+      {
+        "domain": "nel.goog",
         "rank": 839,
+        "sources": [
+          "ShadowWhisperer Tracking",
+          "Ultimate"
+        ]
+      },
+      {
+        "domain": "adjust.com",
+        "rank": 843,
         "sources": [
           "blocklist-domains",
           "NoTrack blocklist",
@@ -1530,17 +1539,8 @@
         ]
       },
       {
-        "domain": "xvideos.com",
-        "rank": 842,
-        "sources": [
-          "blocklist-domains",
-          "EasyList",
-          "EasyPrivacy"
-        ]
-      },
-      {
         "domain": "liadm.com",
-        "rank": 844,
+        "rank": 845,
         "sources": [
           "blocklist-domains",
           "NoTrack blocklist",
@@ -1558,7 +1558,7 @@
       },
       {
         "domain": "teads.tv",
-        "rank": 845,
+        "rank": 847,
         "sources": [
           "blocklist-domains",
           "NoTrack blocklist",
@@ -1575,7 +1575,7 @@
       },
       {
         "domain": "33across.com",
-        "rank": 855,
+        "rank": 853,
         "sources": [
           "blocklist-domains",
           "NoTrack blocklist",
@@ -1623,7 +1623,7 @@
       },
       {
         "domain": "adgrx.com",
-        "rank": 870,
+        "rank": 871,
         "sources": [
           "blocklist-domains",
           "NoTrack blocklist",
@@ -1640,7 +1640,7 @@
       },
       {
         "domain": "adform.net",
-        "rank": 874,
+        "rank": 873,
         "sources": [
           "blocklist-domains",
           "NoTrack blocklist",
@@ -1656,7 +1656,7 @@
       },
       {
         "domain": "turn.com",
-        "rank": 885,
+        "rank": 883,
         "sources": [
           "blocklist-domains",
           "NoTrack blocklist",
@@ -1669,68 +1669,51 @@
           "Ads and tracking extended",
           "AdGuard DNS filter",
           "EasyPrivacy"
-        ]
-      },
-      {
-        "domain": "company-target.com",
-        "rank": 890,
-        "sources": [
-          "blocklist-domains",
-          "NoTrack blocklist",
-          "ShadowWhisperer Tracking",
-          "1Hosts (Lite)",
-          "hostsVN adservers",
-          "hostsVN domains",
-          "Ultimate",
-          "Ads and tracking extended",
-          "AdGuard DNS filter",
-          "EasyPrivacy"
-        ]
-      },
-      {
-        "domain": "kargo.com",
-        "rank": 891,
-        "sources": [
-          "blocklist-domains",
-          "NoTrack blocklist",
-          "ShadowWhisperer Ads",
-          "1Hosts (Lite)",
-          "hostsVN adservers",
-          "hostsVN domains",
-          "Ultimate",
-          "Ultimate Hosts Blacklist (domains2)",
-          "Ads and tracking extended",
-          "AdGuard DNS filter",
-          "EasyList"
-        ]
-      },
-      {
-        "domain": "smilewanted.com",
-        "rank": 892,
-        "sources": [
-          "blocklist-domains",
-          "NoTrack blocklist",
-          "ShadowWhisperer Ads",
-          "1Hosts (Lite)",
-          "hostsVN adservers",
-          "hostsVN domains",
-          "Ultimate",
-          "oisd small",
-          "Ads and tracking extended",
-          "AdGuard DNS filter",
-          "EasyList"
         ]
       },
       {
         "domain": "firebaseio.com",
-        "rank": 895,
+        "rank": 885,
         "sources": [
           "Ultimate Hosts Blacklist (domains2)"
         ]
       },
       {
+        "domain": "company-target.com",
+        "rank": 891,
+        "sources": [
+          "blocklist-domains",
+          "NoTrack blocklist",
+          "ShadowWhisperer Tracking",
+          "1Hosts (Lite)",
+          "hostsVN adservers",
+          "hostsVN domains",
+          "Ultimate",
+          "Ads and tracking extended",
+          "AdGuard DNS filter",
+          "EasyPrivacy"
+        ]
+      },
+      {
+        "domain": "smilewanted.com",
+        "rank": 893,
+        "sources": [
+          "blocklist-domains",
+          "NoTrack blocklist",
+          "ShadowWhisperer Ads",
+          "1Hosts (Lite)",
+          "hostsVN adservers",
+          "hostsVN domains",
+          "Ultimate",
+          "oisd small",
+          "Ads and tracking extended",
+          "AdGuard DNS filter",
+          "EasyList"
+        ]
+      },
+      {
         "domain": "unrulymedia.com",
-        "rank": 896,
+        "rank": 895,
         "sources": [
           "blocklist-domains",
           "NoTrack blocklist",
@@ -1747,7 +1730,7 @@
       },
       {
         "domain": "networkadvertising.org",
-        "rank": 897,
+        "rank": 896,
         "sources": [
           "NoTrack blocklist",
           "ShadowWhisperer Ads",
@@ -1757,7 +1740,7 @@
       },
       {
         "domain": "onetag-sys.com",
-        "rank": 900,
+        "rank": 899,
         "sources": [
           "blocklist-domains",
           "NoTrack blocklist",
@@ -1772,8 +1755,25 @@
         ]
       },
       {
+        "domain": "kargo.com",
+        "rank": 900,
+        "sources": [
+          "blocklist-domains",
+          "NoTrack blocklist",
+          "ShadowWhisperer Ads",
+          "1Hosts (Lite)",
+          "hostsVN adservers",
+          "hostsVN domains",
+          "Ultimate",
+          "Ultimate Hosts Blacklist (domains2)",
+          "Ads and tracking extended",
+          "AdGuard DNS filter",
+          "EasyList"
+        ]
+      },
+      {
         "domain": "pornhub.com",
-        "rank": 902,
+        "rank": 904,
         "sources": [
           "blocklist-domains",
           "EasyList"
@@ -1781,7 +1781,7 @@
       },
       {
         "domain": "alphonso.tv",
-        "rank": 920,
+        "rank": 919,
         "sources": [
           "blocklist-domains",
           "NoTrack blocklist",
@@ -1798,7 +1798,7 @@
       },
       {
         "domain": "fwmrm.net",
-        "rank": 923,
+        "rank": 924,
         "sources": [
           "blocklist-domains",
           "NoTrack blocklist",
@@ -1813,7 +1813,7 @@
       },
       {
         "domain": "character.ai",
-        "rank": 925,
+        "rank": 927,
         "sources": [
           "blocklist-domains",
           "EasyList"
@@ -1836,15 +1836,8 @@
         ]
       },
       {
-        "domain": "mercadolibre.com.ar",
-        "rank": 931,
-        "sources": [
-          "Ultimate Hosts Blacklist (domains2)"
-        ]
-      },
-      {
         "domain": "pendo.io",
-        "rank": 934,
+        "rank": 930,
         "sources": [
           "ShadowWhisperer Tracking",
           "Ads and tracking extended",
@@ -1852,16 +1845,15 @@
         ]
       },
       {
-        "domain": "pimpbunny.com",
-        "rank": 941,
+        "domain": "mercadolibre.com.ar",
+        "rank": 932,
         "sources": [
-          "blocklist-domains",
-          "EasyList"
+          "Ultimate Hosts Blacklist (domains2)"
         ]
       },
       {
         "domain": "flashtalking.com",
-        "rank": 942,
+        "rank": 943,
         "sources": [
           "blocklist-domains",
           "NoTrack blocklist",
@@ -1878,20 +1870,10 @@
       },
       {
         "domain": "chaturbate.com",
-        "rank": 944,
+        "rank": 946,
         "sources": [
           "blocklist-domains",
           "EasyList"
-        ]
-      },
-      {
-        "domain": "posthog.com",
-        "rank": 947,
-        "sources": [
-          "ShadowWhisperer Tracking",
-          "Ultimate",
-          "Ads and tracking extended",
-          "EasyPrivacy"
         ]
       },
       {
@@ -1912,24 +1894,33 @@
         ]
       },
       {
-        "domain": "vtwenty.com",
-        "rank": 951,
+        "domain": "posthog.com",
+        "rank": 949,
         "sources": [
           "ShadowWhisperer Tracking",
-          "1Hosts (Lite)",
-          "Ultimate"
+          "Ultimate",
+          "Ads and tracking extended",
+          "EasyPrivacy"
         ]
       },
       {
         "domain": "xhamster46.desi",
-        "rank": 952,
+        "rank": 953,
         "sources": [
           "blocklist-domains"
         ]
       },
       {
+        "domain": "pimpbunny.com",
+        "rank": 954,
+        "sources": [
+          "blocklist-domains",
+          "EasyList"
+        ]
+      },
+      {
         "domain": "cootlogix.com",
-        "rank": 959,
+        "rank": 957,
         "sources": [
           "blocklist-domains",
           "NoTrack blocklist",
@@ -1940,6 +1931,15 @@
           "Ads and tracking extended",
           "AdGuard DNS filter",
           "EasyList"
+        ]
+      },
+      {
+        "domain": "vtwenty.com",
+        "rank": 961,
+        "sources": [
+          "ShadowWhisperer Tracking",
+          "1Hosts (Lite)",
+          "Ultimate"
         ]
       },
       {
@@ -1961,8 +1961,15 @@
         ]
       },
       {
+        "domain": "sendgrid.net",
+        "rank": 985,
+        "sources": [
+          "Ads and tracking extended"
+        ]
+      },
+      {
         "domain": "eu-1-id5-sync.com",
-        "rank": 986,
+        "rank": 988,
         "sources": [
           "blocklist-domains",
           "ShadowWhisperer Tracking",
@@ -1976,45 +1983,28 @@
         ]
       },
       {
-        "domain": "sendgrid.net",
-        "rank": 994,
-        "sources": [
-          "Ads and tracking extended"
-        ]
-      },
-      {
         "domain": "thenai.org",
-        "rank": 1004,
+        "rank": 1001,
         "sources": [
           "ShadowWhisperer Ads"
         ]
       },
       {
-        "domain": "gotinder.com",
+        "domain": "sensic.net",
         "rank": 1005,
         "sources": [
-          "blocklist-domains"
-        ]
-      },
-      {
-        "domain": "btloader.com",
-        "rank": 1006,
-        "sources": [
-          "blocklist-domains",
           "NoTrack blocklist",
-          "ShadowWhisperer Ads",
-          "1Hosts (Lite)",
+          "ShadowWhisperer Tracking",
           "hostsVN adservers",
           "hostsVN domains",
           "Ultimate",
-          "oisd small",
           "Ads and tracking extended",
           "AdGuard DNS filter",
           "EasyPrivacy"
         ]
       },
       {
-        "domain": "presage.io",
+        "domain": "btloader.com",
         "rank": 1007,
         "sources": [
           "blocklist-domains",
@@ -2031,56 +2021,41 @@
         ]
       },
       {
-        "domain": "datadome.co",
-        "rank": 1021,
+        "domain": "gotinder.com",
+        "rank": 1008,
         "sources": [
-          "ShadowWhisperer Tracking",
-          "Ads and tracking extended",
-          "EasyPrivacy"
+          "blocklist-domains"
         ]
       },
       {
-        "domain": "kwai.com",
-        "rank": 1026,
+        "domain": "presage.io",
+        "rank": 1010,
         "sources": [
           "blocklist-domains",
-          "Ultimate"
-        ]
-      },
-      {
-        "domain": "xhcdn.com",
-        "rank": 1031,
-        "sources": [
-          "blocklist-domains",
-          "EasyList",
-          "EasyPrivacy"
-        ]
-      },
-      {
-        "domain": "sensic.net",
-        "rank": 1046,
-        "sources": [
           "NoTrack blocklist",
-          "ShadowWhisperer Tracking",
+          "ShadowWhisperer Ads",
+          "1Hosts (Lite)",
           "hostsVN adservers",
           "hostsVN domains",
           "Ultimate",
+          "oisd small",
           "Ads and tracking extended",
           "AdGuard DNS filter",
           "EasyPrivacy"
         ]
       },
       {
-        "domain": "xiaohongshu.com",
-        "rank": 1047,
+        "domain": "datadome.co",
+        "rank": 1025,
         "sources": [
-          "blocklist-domains",
+          "ShadowWhisperer Tracking",
+          "Ads and tracking extended",
           "EasyPrivacy"
         ]
       },
       {
         "domain": "richaudience.com",
-        "rank": 1048,
+        "rank": 1028,
         "sources": [
           "blocklist-domains",
           "NoTrack blocklist",
@@ -2095,8 +2070,16 @@
         ]
       },
       {
-        "domain": "tnaflix.com",
-        "rank": 1049,
+        "domain": "kwai.com",
+        "rank": 1029,
+        "sources": [
+          "blocklist-domains",
+          "Ultimate"
+        ]
+      },
+      {
+        "domain": "xhcdn.com",
+        "rank": 1034,
         "sources": [
           "blocklist-domains",
           "EasyList",
@@ -2104,8 +2087,33 @@
         ]
       },
       {
-        "domain": "onesignal.com",
+        "domain": "tnaflix.com",
         "rank": 1050,
+        "sources": [
+          "blocklist-domains",
+          "EasyList",
+          "EasyPrivacy"
+        ]
+      },
+      {
+        "domain": "xiaohongshu.com",
+        "rank": 1052,
+        "sources": [
+          "blocklist-domains",
+          "EasyPrivacy"
+        ]
+      },
+      {
+        "domain": "intercom.com",
+        "rank": 1053,
+        "sources": [
+          "NoTrack blocklist",
+          "Ultimate Hosts Blacklist (domains2)"
+        ]
+      },
+      {
+        "domain": "onesignal.com",
+        "rank": 1054,
         "sources": [
           "NoTrack blocklist",
           "ShadowWhisperer Ads",
@@ -2115,7 +2123,7 @@
       },
       {
         "domain": "bidmachine.io",
-        "rank": 1051,
+        "rank": 1057,
         "sources": [
           "blocklist-domains",
           "ShadowWhisperer Ads",
@@ -2128,16 +2136,8 @@
         ]
       },
       {
-        "domain": "intercom.com",
-        "rank": 1052,
-        "sources": [
-          "NoTrack blocklist",
-          "Ultimate Hosts Blacklist (domains2)"
-        ]
-      },
-      {
         "domain": "statcounter.com",
-        "rank": 1062,
+        "rank": 1069,
         "sources": [
           "blocklist-domains",
           "NoTrack blocklist",
@@ -2151,7 +2151,7 @@
       },
       {
         "domain": "kueezrtb.com",
-        "rank": 1071,
+        "rank": 1073,
         "sources": [
           "blocklist-domains",
           "NoTrack blocklist",
@@ -2167,7 +2167,7 @@
       },
       {
         "domain": "app-analytics-services-att.com",
-        "rank": 1080,
+        "rank": 1082,
         "sources": [
           "blocklist-domains",
           "1Hosts (Lite)",
@@ -2200,14 +2200,14 @@
       },
       {
         "domain": "apkpure.com",
-        "rank": 1095,
+        "rank": 1094,
         "sources": [
           "Anti-Piracy"
         ]
       },
       {
         "domain": "bet365.com",
-        "rank": 1113,
+        "rank": 1114,
         "sources": [
           "blocklist-domains",
           "Gambling",
@@ -2216,7 +2216,7 @@
       },
       {
         "domain": "usercentrics.eu",
-        "rank": 1120,
+        "rank": 1122,
         "sources": [
           "ShadowWhisperer Tracking",
           "EasyPrivacy"
@@ -2224,7 +2224,7 @@
       },
       {
         "domain": "vk-analytics.ru",
-        "rank": 1127,
+        "rank": 1128,
         "sources": [
           "blocklist-domains",
           "NoTrack blocklist",
@@ -2235,7 +2235,7 @@
       },
       {
         "domain": "xhamster.desi",
-        "rank": 1146,
+        "rank": 1144,
         "sources": [
           "blocklist-domains"
         ]
@@ -2249,7 +2249,7 @@
       },
       {
         "domain": "mythad.com",
-        "rank": 1166,
+        "rank": 1170,
         "sources": [
           "blocklist-domains",
           "ShadowWhisperer Ads",
@@ -2261,14 +2261,22 @@
       },
       {
         "domain": "360safe.com",
-        "rank": 1169,
+        "rank": 1171,
         "sources": [
           "Ads and tracking extended"
         ]
       },
       {
+        "domain": "xhaccess.com",
+        "rank": 1172,
+        "sources": [
+          "blocklist-domains",
+          "EasyList"
+        ]
+      },
+      {
         "domain": "samsungacr.com",
-        "rank": 1170,
+        "rank": 1173,
         "sources": [
           "blocklist-domains",
           "ShadowWhisperer Tracking",
@@ -2282,16 +2290,8 @@
         ]
       },
       {
-        "domain": "xhaccess.com",
-        "rank": 1171,
-        "sources": [
-          "blocklist-domains",
-          "EasyList"
-        ]
-      },
-      {
         "domain": "dmm.co.jp",
-        "rank": 1177,
+        "rank": 1178,
         "sources": [
           "blocklist-domains",
           "EasyPrivacy"
@@ -2299,9 +2299,26 @@
       },
       {
         "domain": "xhamster2.com",
-        "rank": 1186,
+        "rank": 1185,
         "sources": [
           "blocklist-domains",
+          "EasyList"
+        ]
+      },
+      {
+        "domain": "tremorhub.com",
+        "rank": 1187,
+        "sources": [
+          "blocklist-domains",
+          "NoTrack blocklist",
+          "ShadowWhisperer Ads",
+          "1Hosts (Lite)",
+          "hostsVN adservers",
+          "hostsVN domains",
+          "Ultimate",
+          "oisd small",
+          "Ads and tracking extended",
+          "AdGuard DNS filter",
           "EasyList"
         ]
       },
@@ -2314,8 +2331,17 @@
         ]
       },
       {
+        "domain": "eporner.com",
+        "rank": 1192,
+        "sources": [
+          "blocklist-domains",
+          "EasyList",
+          "EasyPrivacy"
+        ]
+      },
+      {
         "domain": "ioam.de",
-        "rank": 1189,
+        "rank": 1194,
         "sources": [
           "blocklist-domains",
           "NoTrack blocklist",
@@ -2331,25 +2357,8 @@
         ]
       },
       {
-        "domain": "tremorhub.com",
-        "rank": 1191,
-        "sources": [
-          "blocklist-domains",
-          "NoTrack blocklist",
-          "ShadowWhisperer Ads",
-          "1Hosts (Lite)",
-          "hostsVN adservers",
-          "hostsVN domains",
-          "Ultimate",
-          "oisd small",
-          "Ads and tracking extended",
-          "AdGuard DNS filter",
-          "EasyList"
-        ]
-      },
-      {
         "domain": "luugy.com",
-        "rank": 1194,
+        "rank": 1196,
         "sources": [
           "blocklist-domains",
           "ShadowWhisperer Ads",
@@ -2361,31 +2370,15 @@
       },
       {
         "domain": "pornpics.com",
-        "rank": 1196,
+        "rank": 1197,
         "sources": [
           "blocklist-domains",
           "EasyList"
         ]
       },
       {
-        "domain": "eporner.com",
-        "rank": 1209,
-        "sources": [
-          "blocklist-domains",
-          "EasyList",
-          "EasyPrivacy"
-        ]
-      },
-      {
-        "domain": "dlsite.com",
-        "rank": 1213,
-        "sources": [
-          "blocklist-domains"
-        ]
-      },
-      {
         "domain": "parklogic.com",
-        "rank": 1215,
+        "rank": 1209,
         "sources": [
           "blocklist-domains",
           "ShadowWhisperer Ads",
@@ -2400,15 +2393,22 @@
         ]
       },
       {
+        "domain": "dlsite.com",
+        "rank": 1211,
+        "sources": [
+          "blocklist-domains"
+        ]
+      },
+      {
         "domain": "fetlife.com",
-        "rank": 1222,
+        "rank": 1219,
         "sources": [
           "blocklist-domains"
         ]
       },
       {
         "domain": "janitorai.com",
-        "rank": 1224,
+        "rank": 1223,
         "sources": [
           "blocklist-domains"
         ]
@@ -2438,7 +2438,7 @@
       },
       {
         "domain": "marketingcloudapis.com",
-        "rank": 1246,
+        "rank": 1249,
         "sources": [
           "blocklist-domains",
           "NoTrack blocklist"
@@ -2446,7 +2446,7 @@
       },
       {
         "domain": "ndcpp-os.com",
-        "rank": 1249,
+        "rank": 1251,
         "sources": [
           "blocklist-domains",
           "Ultimate"
@@ -2454,7 +2454,7 @@
       },
       {
         "domain": "tradplusad.com",
-        "rank": 1250,
+        "rank": 1254,
         "sources": [
           "blocklist-domains",
           "NoTrack blocklist",
@@ -2470,7 +2470,7 @@
       },
       {
         "domain": "furaffinity.net",
-        "rank": 1254,
+        "rank": 1257,
         "sources": [
           "blocklist-domains",
           "EasyList"
@@ -2478,14 +2478,14 @@
       },
       {
         "domain": "beboo.ru",
-        "rank": 1276,
+        "rank": 1277,
         "sources": [
           "blocklist-domains"
         ]
       },
       {
         "domain": "xhspot.com",
-        "rank": 1286,
+        "rank": 1281,
         "sources": [
           "blocklist-domains",
           "EasyList"
@@ -2499,8 +2499,29 @@
         ]
       },
       {
+        "domain": "xhamster19.com",
+        "rank": 1291,
+        "sources": [
+          "blocklist-domains"
+        ]
+      },
+      {
+        "domain": "lookmovie2.to",
+        "rank": 1295,
+        "sources": [
+          "Anti-Piracy"
+        ]
+      },
+      {
+        "domain": "xhstream.com",
+        "rank": 1296,
+        "sources": [
+          "blocklist-domains"
+        ]
+      },
+      {
         "domain": "rayjump.com",
-        "rank": 1294,
+        "rank": 1299,
         "sources": [
           "blocklist-domains",
           "NoTrack blocklist",
@@ -2515,32 +2536,10 @@
         ]
       },
       {
-        "domain": "xhamster19.com",
-        "rank": 1296,
-        "sources": [
-          "blocklist-domains"
-        ]
-      },
-      {
-        "domain": "lookmovie2.to",
-        "rank": 1297,
-        "sources": [
-          "Anti-Piracy"
-        ]
-      },
-      {
-        "domain": "xhstream.com",
-        "rank": 1301,
-        "sources": [
-          "blocklist-domains"
-        ]
-      },
-      {
-        "domain": "youporn.com",
+        "domain": "xhsocial.com",
         "rank": 1302,
         "sources": [
-          "blocklist-domains",
-          "EasyList"
+          "blocklist-domains"
         ]
       },
       {
@@ -2552,15 +2551,39 @@
         ]
       },
       {
-        "domain": "xhsocial.com",
-        "rank": 1307,
+        "domain": "youporn.com",
+        "rank": 1305,
+        "sources": [
+          "blocklist-domains",
+          "EasyList"
+        ]
+      },
+      {
+        "domain": "sslip.io",
+        "rank": 1308,
+        "sources": [
+          "blocklist-domains"
+        ]
+      },
+      {
+        "domain": "fapello.com",
+        "rank": 1309,
+        "sources": [
+          "blocklist-domains",
+          "Streaming (custom)",
+          "EasyList"
+        ]
+      },
+      {
+        "domain": "xhamster1.desi",
+        "rank": 1311,
         "sources": [
           "blocklist-domains"
         ]
       },
       {
         "domain": "singular.net",
-        "rank": 1308,
+        "rank": 1312,
         "sources": [
           "NoTrack blocklist",
           "ShadowWhisperer Tracking",
@@ -2569,52 +2592,29 @@
         ]
       },
       {
-        "domain": "fapello.com",
-        "rank": 1311,
-        "sources": [
-          "blocklist-domains",
-          "Streaming (custom)",
-          "EasyList"
-        ]
-      },
-      {
-        "domain": "sslip.io",
+        "domain": "xham.live",
         "rank": 1313,
         "sources": [
           "blocklist-domains"
         ]
       },
       {
-        "domain": "xham.live",
-        "rank": 1315,
-        "sources": [
-          "blocklist-domains"
-        ]
-      },
-      {
-        "domain": "xhamster1.desi",
-        "rank": 1318,
-        "sources": [
-          "blocklist-domains"
-        ]
-      },
-      {
         "domain": "mundodeportivo.com",
-        "rank": 1324,
+        "rank": 1323,
         "sources": [
           "Gambling"
         ]
       },
       {
         "domain": "oxylabs.io",
-        "rank": 1325,
+        "rank": 1324,
         "sources": [
           "Ultimate"
         ]
       },
       {
         "domain": "adaether.com",
-        "rank": 1330,
+        "rank": 1327,
         "sources": [
           "blocklist-domains",
           "ShadowWhisperer Ads",
@@ -2632,7 +2632,15 @@
       },
       {
         "domain": "redtube.com",
-        "rank": 1338,
+        "rank": 1335,
+        "sources": [
+          "blocklist-domains",
+          "EasyList"
+        ]
+      },
+      {
+        "domain": "f95zone.to",
+        "rank": 1340,
         "sources": [
           "blocklist-domains",
           "EasyList"
@@ -2640,47 +2648,22 @@
       },
       {
         "domain": "netkeiba.com",
-        "rank": 1341,
+        "rank": 1342,
         "sources": [
           "Gambling",
           "EasyPrivacy"
         ]
       },
       {
-        "domain": "f95zone.to",
-        "rank": 1342,
-        "sources": [
-          "blocklist-domains",
-          "EasyList"
-        ]
-      },
-      {
         "domain": "xvideos-cdn.com",
-        "rank": 1345,
+        "rank": 1343,
         "sources": [
           "blocklist-domains"
         ]
       },
       {
-        "domain": "admanmedia.com",
-        "rank": 1349,
-        "sources": [
-          "blocklist-domains",
-          "NoTrack blocklist",
-          "ShadowWhisperer Ads",
-          "1Hosts (Lite)",
-          "hostsVN adservers",
-          "hostsVN domains",
-          "Ultimate",
-          "oisd small",
-          "Ads and tracking extended",
-          "AdGuard DNS filter",
-          "EasyList"
-        ]
-      },
-      {
         "domain": "mparticle.com",
-        "rank": 1350,
+        "rank": 1346,
         "sources": [
           "blocklist-domains",
           "NoTrack blocklist",
@@ -2695,132 +2678,15 @@
       },
       {
         "domain": "noodlemagazine.com",
-        "rank": 1352,
+        "rank": 1350,
         "sources": [
           "blocklist-domains",
           "EasyPrivacy"
         ]
       },
       {
-        "domain": "donmai.us",
-        "rank": 1353,
-        "sources": [
-          "blocklist-domains"
-        ]
-      },
-      {
-        "domain": "thisvid.com",
-        "rank": 1359,
-        "sources": [
-          "blocklist-domains",
-          "EasyList"
-        ]
-      },
-      {
-        "domain": "pornone.com",
-        "rank": 1360,
-        "sources": [
-          "blocklist-domains",
-          "EasyList"
-        ]
-      },
-      {
-        "domain": "youjizz.com",
-        "rank": 1362,
-        "sources": [
-          "blocklist-domains",
-          "EasyList"
-        ]
-      },
-      {
-        "domain": "e621.net",
-        "rank": 1363,
-        "sources": [
-          "blocklist-domains"
-        ]
-      },
-      {
-        "domain": "aznude.com",
-        "rank": 1365,
-        "sources": [
-          "blocklist-domains"
-        ]
-      },
-      {
-        "domain": "imagefap.com",
-        "rank": 1368,
-        "sources": [
-          "blocklist-domains",
-          "EasyPrivacy"
-        ]
-      },
-      {
-        "domain": "hai8g.com",
-        "rank": 1369,
-        "sources": [
-          "blocklist-domains",
-          "ShadowWhisperer Ads",
-          "1Hosts (Lite)",
-          "hostsVN adservers",
-          "hostsVN domains",
-          "Ultimate",
-          "oisd small",
-          "AdGuard DNS filter",
-          "EasyList"
-        ]
-      },
-      {
-        "domain": "ay267.com",
-        "rank": 1376,
-        "sources": [
-          "blocklist-domains",
-          "ShadowWhisperer Ads",
-          "1Hosts (Lite)",
-          "Gambling",
-          "Ultimate",
-          "oisd small",
-          "AdGuard DNS filter",
-          "EasyList"
-        ]
-      },
-      {
-        "domain": "pornhub.org",
-        "rank": 1380,
-        "sources": [
-          "blocklist-domains"
-        ]
-      },
-      {
-        "domain": "beyondwickedmapping.org",
-        "rank": 1383,
-        "sources": [
-          "blocklist-domains",
-          "ShadowWhisperer Tracking",
-          "1Hosts (Lite)",
-          "Ultimate",
-          "oisd small",
-          "AdGuard DNS filter"
-        ]
-      },
-      {
-        "domain": "e-hentai.org",
-        "rank": 1386,
-        "sources": [
-          "blocklist-domains",
-          "Anti-Piracy",
-          "EasyList"
-        ]
-      },
-      {
-        "domain": "fdown.net",
-        "rank": 1388,
-        "sources": [
-          "Anti-Piracy"
-        ]
-      },
-      {
-        "domain": "rfihub.com",
-        "rank": 1393,
+        "domain": "admanmedia.com",
+        "rank": 1351,
         "sources": [
           "blocklist-domains",
           "NoTrack blocklist",
@@ -2836,22 +2702,156 @@
         ]
       },
       {
+        "domain": "donmai.us",
+        "rank": 1352,
+        "sources": [
+          "blocklist-domains"
+        ]
+      },
+      {
+        "domain": "pornone.com",
+        "rank": 1355,
+        "sources": [
+          "blocklist-domains",
+          "EasyList"
+        ]
+      },
+      {
+        "domain": "thisvid.com",
+        "rank": 1357,
+        "sources": [
+          "blocklist-domains",
+          "EasyList"
+        ]
+      },
+      {
+        "domain": "youjizz.com",
+        "rank": 1359,
+        "sources": [
+          "blocklist-domains",
+          "EasyList"
+        ]
+      },
+      {
+        "domain": "e621.net",
+        "rank": 1360,
+        "sources": [
+          "blocklist-domains"
+        ]
+      },
+      {
+        "domain": "aznude.com",
+        "rank": 1362,
+        "sources": [
+          "blocklist-domains"
+        ]
+      },
+      {
+        "domain": "imagefap.com",
+        "rank": 1366,
+        "sources": [
+          "blocklist-domains",
+          "EasyPrivacy"
+        ]
+      },
+      {
+        "domain": "hai8g.com",
+        "rank": 1367,
+        "sources": [
+          "blocklist-domains",
+          "ShadowWhisperer Ads",
+          "1Hosts (Lite)",
+          "hostsVN adservers",
+          "hostsVN domains",
+          "Ultimate",
+          "oisd small",
+          "AdGuard DNS filter",
+          "EasyList"
+        ]
+      },
+      {
+        "domain": "pornhub.org",
+        "rank": 1375,
+        "sources": [
+          "blocklist-domains"
+        ]
+      },
+      {
+        "domain": "beyondwickedmapping.org",
+        "rank": 1378,
+        "sources": [
+          "blocklist-domains",
+          "ShadowWhisperer Tracking",
+          "1Hosts (Lite)",
+          "Ultimate",
+          "oisd small",
+          "AdGuard DNS filter"
+        ]
+      },
+      {
+        "domain": "e-hentai.org",
+        "rank": 1384,
+        "sources": [
+          "blocklist-domains",
+          "Anti-Piracy",
+          "EasyList"
+        ]
+      },
+      {
+        "domain": "fdown.net",
+        "rank": 1385,
+        "sources": [
+          "Anti-Piracy"
+        ]
+      },
+      {
+        "domain": "rfihub.com",
+        "rank": 1386,
+        "sources": [
+          "blocklist-domains",
+          "NoTrack blocklist",
+          "ShadowWhisperer Ads",
+          "1Hosts (Lite)",
+          "hostsVN adservers",
+          "hostsVN domains",
+          "Ultimate",
+          "oisd small",
+          "Ads and tracking extended",
+          "AdGuard DNS filter",
+          "EasyList"
+        ]
+      },
+      {
+        "domain": "ay267.com",
+        "rank": 1394,
+        "sources": [
+          "blocklist-domains",
+          "ShadowWhisperer Ads",
+          "1Hosts (Lite)",
+          "Gambling",
+          "Ultimate",
+          "oisd small",
+          "AdGuard DNS filter",
+          "EasyList"
+        ]
+      },
+      {
         "domain": "xnxxvideos.me",
-        "rank": 1396,
+        "rank": 1395,
         "sources": [
           "blocklist-domains"
         ]
       },
       {
         "domain": "missav.ws",
-        "rank": 1400,
+        "rank": 1399,
         "sources": [
           "blocklist-domains"
         ]
       },
       {
         "domain": "xxxbule.com",
-        "rank": 1402,
+        "rank": 1400,
         "sources": [
           "blocklist-domains",
           "EasyList"
@@ -2859,7 +2859,7 @@
       },
       {
         "domain": "rule34video.com",
-        "rank": 1403,
+        "rank": 1405,
         "sources": [
           "blocklist-domains",
           "EasyList"
@@ -2867,23 +2867,16 @@
       },
       {
         "domain": "sportybet.com",
-        "rank": 1404,
+        "rank": 1406,
         "sources": [
           "Gambling"
         ]
       },
       {
         "domain": "navitime.co.jp",
-        "rank": 1409,
+        "rank": 1412,
         "sources": [
           "Big List of Hacked Malware Web Sites"
-        ]
-      },
-      {
-        "domain": "videoxx.com",
-        "rank": 1414,
-        "sources": [
-          "blocklist-domains"
         ]
       },
       {
@@ -2904,15 +2897,15 @@
         ]
       },
       {
-        "domain": "mangago.me",
-        "rank": 1420,
+        "domain": "videoxx.com",
+        "rank": 1418,
         "sources": [
           "blocklist-domains"
         ]
       },
       {
         "domain": "adroll.com",
-        "rank": 1421,
+        "rank": 1423,
         "sources": [
           "blocklist-domains",
           "NoTrack blocklist",
@@ -2928,36 +2921,45 @@
         ]
       },
       {
+        "domain": "mangago.me",
+        "rank": 1424,
+        "sources": [
+          "blocklist-domains"
+        ]
+      },
+      {
         "domain": "hollywoodbets.net",
-        "rank": 1426,
+        "rank": 1430,
         "sources": [
           "Gambling"
         ]
       },
       {
         "domain": "luxuretv.com",
-        "rank": 1430,
+        "rank": 1435,
         "sources": [
           "blocklist-domains"
         ]
       },
       {
+        "domain": "xnxx.tv",
+        "rank": 1442,
+        "sources": [
+          "blocklist-domains",
+          "EasyList",
+          "EasyPrivacy"
+        ]
+      },
+      {
         "domain": "nesine.com",
-        "rank": 1436,
+        "rank": 1443,
         "sources": [
           "Gambling"
         ]
       },
       {
         "domain": "fpo.xxx",
-        "rank": 1439,
-        "sources": [
-          "blocklist-domains"
-        ]
-      },
-      {
-        "domain": "sex-studentki.team",
-        "rank": 1443,
+        "rank": 1445,
         "sources": [
           "blocklist-domains"
         ]
