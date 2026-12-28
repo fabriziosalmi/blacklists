@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T00:25:01.957971+00:00",
+  "generated_at": "2026-12-28T00:25:51.273781+00:00",
   "state": "measured",
   "entries": 2066,
   "unique": 2066,
@@ -1310,7 +1310,6 @@
       "domain": "feedburner.google.com",
       "held_back_from": [
         "ShadowWhisperer Ads",
-        "Ultimate",
         "Ultimate Hosts Blacklist (domains2)"
       ]
     },
