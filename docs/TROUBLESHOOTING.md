@@ -24,10 +24,9 @@ This guide helps you resolve common issues with the blacklists.
 
 1. **Check GitHub status**: Visit [GitHub Status](https://www.githubstatus.com/)
 
-2. **Try alternative URL**:
+2. **Retry the release download**: the lists are published only as release assets. The repository holds no raw copy (`all.fqdn.blacklist` is an intermediate file of the build and is not committed), so retry the same URL:
 ```bash
-# Instead of releases URL, try raw file
-wget https://raw.githubusercontent.com/fabriziosalmi/blacklists/main/all.fqdn.blacklist
+curl -fL --retry 3 -o blacklist.txt https://github.com/fabriziosalmi/blacklists/releases/download/latest/blacklist.txt
 ```
 
 3. **Check network connectivity**:
