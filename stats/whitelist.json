@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-29T00:26:36.614456+00:00",
+  "generated_at": "2026-12-30T00:23:34.543963+00:00",
   "state": "measured",
   "entries": 2066,
   "unique": 2066,
-  "active": 642,
-  "dormant": 1424,
+  "active": 640,
+  "dormant": 1426,
   "duplicates": [],
   "active_entries": [
     {
@@ -3165,18 +3165,6 @@
         "uBO badware risks",
         "EasyList",
         "EasyPrivacy"
-      ]
-    },
-    {
-      "domain": "safebrowsing.google.com",
-      "held_back_from": [
-        "ShadowWhisperer Tracking"
-      ]
-    },
-    {
-      "domain": "safebrowsing.googleapis.com",
-      "held_back_from": [
-        "ShadowWhisperer Tracking"
       ]
     },
     {
