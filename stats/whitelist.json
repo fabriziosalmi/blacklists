@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T00:23:34.543963+00:00",
+  "generated_at": "2026-12-31T00:22:53.455295+00:00",
   "state": "measured",
   "entries": 2066,
   "unique": 2066,
@@ -1755,6 +1755,7 @@
     {
       "domain": "h-charter.online-metrix.net",
       "held_back_from": [
+        "Ultimate",
         "Ultimate Hosts Blacklist (domains2)",
         "Ads and tracking extended"
       ]
